@@ -1,0 +1,50 @@
+[
+  {
+    "item": "Rice",
+    "quantity": 5,
+    "priceKobo": 250000,
+    "method": "cash"
+  },
+  {
+    "item": "Sugar",
+    "quantity": 3,
+    "priceKobo": 150000,
+    "method": "transfer"
+  },
+  {
+    "item": "Milk",
+    "quantity": 10,
+    "priceKobo": 80000,
+    "method": "pos"
+  },
+  {
+    "item": "Rice",
+    "quantity": 4,
+    "priceKobo": 250000,
+    "method": "transfer"
+  },
+  {
+    "item": "Indomie",
+    "quantity": 20,
+    "priceKobo": 120000,
+    "method": "cash"
+  },
+  {
+    "item": "Sugar",
+    "quantity": 6,
+    "priceKobo": 150000,
+    "method": "pos"
+  },
+  {
+    "item": "Milk",
+    "quantity": 8,
+    "priceKobo": 80000,
+    "method": "cash"
+  },
+  {
+    "item": "Indomie",
+    "quantity": 15,
+    "priceKobo": 120000,
+    "method": "transfer"
+  }
+]
